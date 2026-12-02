@@ -4,7 +4,7 @@
     "paths": {
       "@/*": ["./src/*"],
       "@/ui/*": ["./src/app/ui/*"],   
-      "@/ui/playground/*": ["./src/app/ui/playground/*"],
+      "@/ui/playground/*": ["src/app/components/Playground/*"],
       "@/components/*": ["./src/app/components/*"],
       "@/assets/*": ["./public/*"],     
     }

@@ -1,0 +1,46 @@
+/* Initial hidden state */
+.logoButton {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -35%);
+    opacity: 0;
+
+    cursor: pointer;
+    display: block;
+
+    transition:
+        opacity 1.2s ease,
+        transform 1.2s cubic-bezier(0.22, 1, 0.36, 1),
+        filter 0.3s ease;
+
+    filter: drop-shadow(0 8px 12px rgba(130, 85, 180, 0.15));
+}
+
+/* Fade in while rising */
+.visible {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+}
+
+/* Image sizing */
+.logoImage {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* Hover interaction */
+.logoButton:hover {
+    transform: translate(-50%, -53%) scale(1.04);
+
+    filter: drop-shadow(
+        0 12px 16px rgba(130, 85, 180, 0.35)
+    );
+}
+
+/* Click interaction */
+.logoButton:active {
+    transform: translate(-50%, -48%) scale(0.97);
+}

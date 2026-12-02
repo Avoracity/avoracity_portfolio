@@ -1,12 +1,12 @@
 "use client";
-import Navbar from "@/ui/Navbar";
-import Hero from "@/ui/Hero";
-import Studio from "@/ui/Artstudio";
-import Introgami from "@/ui/Introgami";
-import Lividi from "@/ui/Lividi";
-import Tmania from "@/ui/Tmania";
-import Cssplayground from "@/app/ui/playground/Cssplayground";
-import Footer from "@/ui/Footer";
+import Navbar from "@/app/components/Navbar/Navbar";
+import Hero from "@/app/components/Hero/Hero";
+import Studio from "@/app/components/AvoracityShop/AvoracityShop";
+import Introgami from "@/app/components/Introgami/Introgami";
+import Lividi from "@/app/components/Lividi/Lividi";
+import Tmania from "@/app/components/Tmania/Tmania";
+import Cssplayground from "@/app/components/Playground/Cssplayground";
+import Footer from "@/app/components/Footer/Footer";
 import { useEffect } from "react";
 
 export default function Home() {
