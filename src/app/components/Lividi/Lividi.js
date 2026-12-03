@@ -11,16 +11,20 @@ export default function Lividi() {
     const { elementRef, visible } = useScrollFadeIn(0.2);
 
     return (
-        <div id="introgami" className="relative w-full">
-            <Image
-                src="/lividibg.png"
-                alt=""
-                width={1600}
-                height={900}
-                sizes="100vw"
-                className="block w-full h-auto"
-                
-            />
+        <div id="lividi" className="snap-section relative w-full h-[100dvh] overflow-hidden">
+             {/* Wallpaper */}
+            <picture>
+                <source
+                    media="(max-width: 768px)"
+                    srcSet="/lividibg-mobile.png"
+                />
+
+                <img
+                    src="/lividibg.png"
+                    alt=""
+                    className="absolute inset-0 h-full w-full object-cover object-center"
+                />
+            </picture>
 
            {/* Clickable Logo */}
             <Link

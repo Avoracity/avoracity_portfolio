@@ -1,28 +1,33 @@
-"use client"; // react hooks and APIs being used
-import Image from "next/image";
-import { useEffect, useRef, useState } from "react";
+"use client";
+
 import Link from "next/link";
 import styles from "../../../app/styles/logobtn.module.css";
 import useScrollFadeIn from "../../hooks/useScrollFadeIn";
+import Image from "next/image";
 
 export default function Introgami() {
-
     const { elementRef, visible } = useScrollFadeIn(0.2);
 
-
     return (
-        <div id="introgami" className="relative w-full">
-            <Image
-                src="/introgamibg.png"
-                alt=""
-                width={1600}
-                height={900}
-                sizes="100vw"
-                className="block w-full h-auto"
-                
-            />
+        <section
+            id="introgami"
+            className="snap-section relative w-full h-[100dvh] overflow-hidden"
+        >
+   {/* Wallpaper */}
+            <picture>
+                <source
+                    media="(max-width: 768px)"
+                    srcSet="/introgamibg-mobile.png"
+                />
 
-           {/* Clickable Logo */}
+                <img
+                    src="/introgamibg.png"
+                    alt=""
+                    className="absolute inset-0 h-full w-full object-cover object-center"
+                />
+            </picture>
+
+            {/* Clickable Logo */}
             <Link
                 href="/"
                 ref={elementRef}
@@ -34,14 +39,11 @@ export default function Introgami() {
                 <Image
                     src="/introgamiLogoIconBtn.png"
                     alt="Home"
+                    className={styles.logoImage}
                     width={800}
                     height={800}
-                    className={styles.logoImage}
                 />
             </Link>
-
-
-
-        </div>
+        </section>
     );
 }

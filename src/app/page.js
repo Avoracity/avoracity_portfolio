@@ -8,9 +8,10 @@ import Tmania from "@/app/components/Tmania/Tmania";
 import Cssplayground from "@/app/components/Playground/Cssplayground";
 import Footer from "@/app/components/Footer/Footer";
 import { useEffect } from "react";
+import  useFullPageScroll  from "@/app/hooks/useFullPageScroll";
 
 export default function Home() {
-
+ useFullPageScroll();
   // Scroll to top on page reload
  useEffect(() => {
   if (window.location.hash) {

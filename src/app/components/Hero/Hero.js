@@ -16,19 +16,22 @@ export default function Hero() {
   }, []);
 
   return (
-    <div className="relative w-full">
+    <div className="snap-section relative w-full h-[100dvh] overflow-hidden">
 
       {/* Background */}
-      <Image
-        src="/herobg.png"
-        alt=""
-        width={1600}
-        height={900}
-        priority
-        sizes="100vw"
-        className="block w-full h-auto"
-      />
+  {/* Wallpaper */}
+            <picture>
+                <source
+                    media="(max-width: 768px)"
+                    srcSet="/herobg-mobile.png"
+                />
 
+                <img
+                    src="/herobg.png"
+                    alt=""
+                    className="absolute inset-0 h-full w-full object-cover object-center"
+                />
+            </picture>
       {/* Dark overlay */}
       <div className="absolute inset-0 bg-black/50 z-0" />
 
