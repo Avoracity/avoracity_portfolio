@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { Chewy } from "next/font/google";
 import styles from "../../../app/styles/logobtn.module.css";
@@ -45,19 +46,25 @@ export default function Artstudio() {
                     <div className={styles.cardInner}>
 
                         <span className={styles.cardNumber}>
-                            ✧ I ✧
+                            ✧ II ✧
                         </span>
 
-                        <div className={styles.cardSymbol}>
-                            ✎
+                        <div className={styles.logoContainer}>
+                            <Image
+                                src="/Avoracitylogo.png"
+                                alt="Avoracity"
+                                width={500}
+                                height={500}
+                                className={styles.anyLogo}
+                            />
                         </div>
 
                         <span className={`${styles.cardTitle} ${chewy.className}`}>
-                            Avoracity Shop
+                            Commission Studio
                         </span>
 
                         <span className={styles.cardSubtitle}>
-                            CREATE • GAZE • DREAM
+                            EXPLORE • GAZE • DREAM
                         </span>
 
                         <span className={styles.cardBottom}>

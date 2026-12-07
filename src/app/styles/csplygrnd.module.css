@@ -1,0 +1,160 @@
+/* ========================================
+   MODAL WRAPPER
+======================================== */
+
+.modalWrapper {
+    position: absolute;
+    inset: 0;
+    z-index: 20;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 2rem;
+}
+
+
+/* ========================================
+   OUTER TAROT CARD
+======================================== */
+
+.tarotCard {
+    position: relative;
+
+    width: 276px;
+    height: 408px;
+
+    padding: 9px;
+
+    border-radius: 12px;
+    border: 2px solid #dfbd68;
+
+    background: #f5e6ad;
+
+    box-shadow: 0 8px 25px rgba(80, 60, 20, 0.25);
+
+    transition: transform 300ms ease;
+}
+
+.tarotCard:hover {
+    transform: translateY(-8px) rotate(-2deg);
+}
+
+
+/* ========================================
+   INNER CARD
+======================================== */
+
+.cardInner {
+    position: relative;
+
+    width: 100%;
+    height: 100%;
+
+    border: 1px solid #dfbd68;
+    border-radius: 7px;
+
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 20px 12px;
+}
+
+
+/* ========================================
+   ANIMATED BACKGROUND
+======================================== */
+
+.animatedBackground {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    overflow: hidden;
+}
+
+.blackBackground {
+    position: absolute;
+    inset: 0;
+    background: #171717;
+}
+
+.movingStars {
+    position: absolute;
+    inset: 0;
+
+    opacity: 0.3;
+
+    background-image: url("/star.svg");
+    background-size: 8%;
+    background-position: center;
+
+    animation: pan 60s linear infinite;
+}
+
+.backgroundGradient {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        to bottom right,
+        rgba(255, 255, 255, 0.1),
+        transparent
+    );
+}
+
+
+/* ========================================
+   CARD CONTENT
+======================================== */
+
+.cardContent {
+    position: relative;
+    z-index: 10;
+
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+
+    color: #f5e6ad;
+}
+
+.cardNumber {
+    font-family: serif;
+    font-size: 15px;
+    letter-spacing: 4px;
+}
+
+.cardSymbol {
+    font-family: monospace;
+    font-size: 60px;
+    font-weight: bold;
+    color: #e8ca79;
+}
+
+.cardTitle {
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: -0.5px;
+    white-space: nowrap;
+}
+
+.cardSubtitle {
+    font-family: monospace;
+    font-size: 8px;
+    letter-spacing: 2px;
+    margin-top: -12px;
+    white-space: nowrap;
+}
+
+.cardBottom {
+    font-size: 23px;
+}

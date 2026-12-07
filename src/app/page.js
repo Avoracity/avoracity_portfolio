@@ -5,7 +5,7 @@ import Studio from "@/app/components/AvoracityShop/AvoracityShop";
 import Introgami from "@/app/components/Introgami/Introgami";
 import Lividi from "@/app/components/Lividi/Lividi";
 import Tmania from "@/app/components/Tmania/Tmania";
-import Cssplayground from "@/app/components/Playground/Cssplayground";
+import Cssplayground from "@/app/components/Playground/page";
 import Footer from "@/app/components/Footer/Footer";
 import { useEffect } from "react";
 import  useFullPageScroll  from "@/app/hooks/useFullPageScroll";

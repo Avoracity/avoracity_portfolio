@@ -37,14 +37,18 @@ export default function Introgami() {
                 <div className={`${styles.tarotCard} ${styles.pinkTheme}`}>
                     <div className={styles.cardInner}>
 
-                        <span className={styles.cardNumber}>✧ II ✧</span>
+                        <span className={styles.cardNumber}>✧ III ✧</span>
 
-                        <div className={styles.cardSymbol}>
-                            ✿
+                        <div className={styles.logoContainer}>
+                            <img
+                                src="/introgamiLogo.png"
+                                alt="Introgami Logo"
+                                className={styles.anyLogo}
+                            />
                         </div>
 
                         <span className={styles.cardTitle}>
-                            Introgami
+                            DIY Project Board
                         </span>
 
                         <span className={styles.cardSubtitle}>

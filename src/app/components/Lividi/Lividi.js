@@ -38,14 +38,18 @@ export default function Lividi() {
                 <div className={`${styles.tarotCard} ${styles.greenTheme}`}>
                     <div className={styles.cardInner}>
 
-                        <span className={styles.cardNumber}>✧ III ✧</span>
+                        <span className={styles.cardNumber}>✧ IV ✧</span>
 
-                        <div className={styles.cardSymbol}>
-                            ❧
+                        <div className={styles.logoContainer}>
+                            <img
+                                src="/lividiLogo.png"
+                                alt="Lividi Logo"
+                                className={styles.anyLogo}
+                            />
                         </div>
 
                         <span className={styles.cardTitle}>
-                            Lividi
+                            Mobile App
                         </span>
 
                         <span className={styles.cardSubtitle}>
