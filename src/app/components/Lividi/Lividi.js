@@ -1,18 +1,18 @@
-"use client"; // react hooks and APIs being used
-import Image from "next/image";
-import { useEffect, useRef, useState } from "react";
+"use client";
+
 import Link from "next/link";
 import styles from "../../../app/styles/logobtn.module.css";
 import useScrollFadeIn from "../../hooks/useScrollFadeIn";
 
-
 export default function Lividi() {
-
     const { elementRef, visible } = useScrollFadeIn(0.2);
 
     return (
-        <div id="lividi" className="snap-section relative w-full h-[100dvh] overflow-hidden">
-             {/* Wallpaper */}
+        <section
+            id="lividi"
+            className="snap-section relative w-full h-[100dvh] overflow-hidden"
+        >
+            {/* Wallpaper */}
             <picture>
                 <source
                     media="(max-width: 768px)"
@@ -26,26 +26,39 @@ export default function Lividi() {
                 />
             </picture>
 
-           {/* Clickable Logo */}
+            {/* Green Tarot Card Button */}
             <Link
                 href="/"
                 ref={elementRef}
-                aria-label="go to lividi.com"
+                aria-label="Go to Lividi"
                 className={`${styles.logoButton} ${
                     visible ? styles.visible : ""
                 }`}
             >
-                <Image
-                    src="/lividiLogoIconBtn.png"
-                    alt="Home"
-                    width={800}
-                    height={800}
-                    className={styles.logoImage}
-                />
+                <div className={`${styles.tarotCard} ${styles.greenTheme}`}>
+                    <div className={styles.cardInner}>
+
+                        <span className={styles.cardNumber}>✧ III ✧</span>
+
+                        <div className={styles.cardSymbol}>
+                            ❧
+                        </div>
+
+                        <span className={styles.cardTitle}>
+                            Lividi
+                        </span>
+
+                        <span className={styles.cardSubtitle}>
+                            HEALTH • CARE • COMPANION
+                        </span>
+
+                        <span className={styles.cardBottom}>
+                            ✧
+                        </span>
+
+                    </div>
+                </div>
             </Link>
-
-
-
-        </div>
+        </section>
     );
 }

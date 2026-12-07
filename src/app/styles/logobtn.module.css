@@ -1,46 +1,160 @@
-/* Initial hidden state */
+/* ========================================
+   TAROT CARD BUTTON
+======================================== */
+
 .logoButton {
     position: absolute;
     top: 50%;
     left: 50%;
-
-    transform: translate(-50%, -35%);
+    transform: translate(-50%, -45%);
     opacity: 0;
-
-    cursor: pointer;
-    display: block;
-
-    transition:
-        opacity 1.2s ease,
-        transform 1.2s cubic-bezier(0.22, 1, 0.36, 1),
-        filter 0.3s ease;
-
-    filter: drop-shadow(0 8px 12px rgba(130, 85, 180, 0.15));
+    transition: opacity 1s ease, transform 1s ease;
+    text-decoration: none;
 }
 
-/* Fade in while rising */
 .visible {
     opacity: 1;
     transform: translate(-50%, -50%);
 }
 
-/* Image sizing */
-.logoImage {
-    display: block;
+
+/* ========================================
+   CARD STRUCTURE
+======================================== */
+
+.tarotCard {
+    width: 230px;
+    height: 340px;
+    padding: 9px;
+    border: 2px solid;
+    border-radius: 12px;
+
+    box-shadow:
+        0 8px 25px rgba(100, 55, 90, 0.2),
+        inset 0 0 15px rgba(255, 255, 255, 0.3);
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cardInner {
     width: 100%;
-    height: auto;
+    height: 100%;
+    border: 1px solid;
+    border-radius: 7px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 20px 12px;
 }
 
-/* Hover interaction */
-.logoButton:hover {
-    transform: translate(-50%, -53%) scale(1.04);
 
-    filter: drop-shadow(
-        0 12px 16px rgba(130, 85, 180, 0.35)
-    );
+/* ========================================
+   CARD TYPOGRAPHY & DECORATIONS
+======================================== */
+
+.cardNumber {
+    font-family: serif;
+    font-size: 15px;
+    letter-spacing: 4px;
 }
 
-/* Click interaction */
-.logoButton:active {
-    transform: translate(-50%, -48%) scale(0.97);
+.cardSymbol {
+    font-size: 65px;
+    line-height: 1;
+}
+
+.cardTitle {
+    font-family: serif;
+    font-size: 29px;
+    font-weight: 600;
+    letter-spacing: -1px;
+}
+
+.cardSubtitle {
+    font-family: monospace;
+    font-size: 8px;
+    letter-spacing: 2px;
+    margin-top: -15px;
+}
+
+.cardBottom {
+    font-size: 23px;
+}
+
+
+/* ========================================
+   PINK THEME — INTROGAMI
+======================================== */
+
+.pinkTheme {
+    background: #f9e0f7;
+    border-color: #d987ad;
+    color: #a65d87;
+}
+
+.pinkTheme .cardInner {
+    border-color: #d987ad;
+}
+
+.pinkTheme .cardSymbol {
+    color: #d987ad;
+}
+
+
+/* ========================================
+   GREEN THEME — LIVIDI
+======================================== */
+
+.greenTheme {
+    background: #cce5c9;
+    border-color: #8eb88b;
+    color: #527c59;
+
+    box-shadow:
+        0 8px 25px rgba(55, 100, 65, 0.2),
+        inset 0 0 15px rgba(255, 255, 255, 0.3);
+}
+
+.greenTheme .cardInner {
+    border-color: #8eb88b;
+}
+
+.greenTheme .cardSymbol {
+    color: #83b98b;
+}
+
+
+/* ========================================
+   PURPLE THEME — ARTSTUDIO
+======================================== */
+
+.purpleTheme {
+    background: #e8dcfa;
+    border-color: #ad85cc;
+    color: #79549b;
+
+    box-shadow:
+        0 8px 25px rgba(100, 55, 90, 0.2),
+        inset 0 0 15px rgba(255, 255, 255, 0.3);
+}
+
+.purpleTheme .cardInner {
+    border-color: #ad85cc;
+}
+
+.purpleTheme .cardSymbol {
+    color: #79549b;
+}
+
+
+/* ========================================
+   HOVER EFFECTS
+======================================== */
+
+.logoButton:hover .tarotCard {
+    transform: translateY(-8px) rotate(-2deg);
+    box-shadow: 0 15px 30px rgba(100, 55, 90, 0.25);
 }

@@ -3,7 +3,6 @@
 import Link from "next/link";
 import styles from "../../../app/styles/logobtn.module.css";
 import useScrollFadeIn from "../../hooks/useScrollFadeIn";
-import Image from "next/image";
 
 export default function Introgami() {
     const { elementRef, visible } = useScrollFadeIn(0.2);
@@ -13,13 +12,12 @@ export default function Introgami() {
             id="introgami"
             className="snap-section relative w-full h-[100dvh] overflow-hidden"
         >
-   {/* Wallpaper */}
+            {/* Wallpaper */}
             <picture>
                 <source
                     media="(max-width: 768px)"
                     srcSet="/introgamibg-mobile.png"
                 />
-
                 <img
                     src="/introgamibg.png"
                     alt=""
@@ -27,7 +25,7 @@ export default function Introgami() {
                 />
             </picture>
 
-            {/* Clickable Logo */}
+            {/* Tarot Card Button */}
             <Link
                 href="/"
                 ref={elementRef}
@@ -36,13 +34,29 @@ export default function Introgami() {
                     visible ? styles.visible : ""
                 }`}
             >
-                <Image
-                    src="/introgamiLogoIconBtn.png"
-                    alt="Home"
-                    className={styles.logoImage}
-                    width={800}
-                    height={800}
-                />
+                <div className={`${styles.tarotCard} ${styles.pinkTheme}`}>
+                    <div className={styles.cardInner}>
+
+                        <span className={styles.cardNumber}>✧ II ✧</span>
+
+                        <div className={styles.cardSymbol}>
+                            ✿
+                        </div>
+
+                        <span className={styles.cardTitle}>
+                            Introgami
+                        </span>
+
+                        <span className={styles.cardSubtitle}>
+                            CREATE • GUIDE • DESIGN
+                        </span>
+
+                        <span className={styles.cardBottom}>
+                            ✧
+                        </span>
+
+                    </div>
+                </div>
             </Link>
         </section>
     );
